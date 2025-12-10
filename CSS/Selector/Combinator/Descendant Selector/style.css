@@ -1,0 +1,13 @@
+main > h1{
+	color:skyblue;
+	background-color: wheat;
+}
+
+main > p{
+	color: black;
+	background-color: gold;
+}
+main p{
+	color:yellow;
+	background-color: black;
+}

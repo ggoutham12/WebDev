@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>JS object properties</title>
+    <h1>Add property</h1>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        let person ={
+            name : 'Goutham',
+            language : 'Tamil',
+            contact : 8608332639,
+        };
+        Object.defineProperty(person, 'age', {value : 23});
+        document.getElementById("demo").innerHTML=person.age;
+        Object.defineProperty(person, 'name',{value:'Goutham G'})
+        document.getElementById("demo").innerHTML=person.name   
+        
+        document.getElementById("demo").innerHTML=Object.getOwnPropertyNames(person)
+
+        // to get keys & values of an object 
+
+        document.getElementById("demo").innerHTML=Object.keys(person)
+        document.getElementById("demo").innerHTML=Object.values(person)
+    </script>
+</body>
+</html>

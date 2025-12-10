@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <title>Js Object Spread</title> -->
+</head>
+<body>
+    <h1>JS Object Spread </h1>
+    <hr>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+        let colors = ['Blue','Black','White','Green']
+        let rgb = [...colors] <!--copying content of colors-->
+        document.getElementById("demo").innerHTML = rgb;
+        
+        //Merging two elements
+        let emp = ['Goutham',23,'Jr.Software Engineer']
+        let details = [30000,'Chennai']
+        
+        let empDetails =[...emp,...details]
+        document.getElementById("demo1").innerHTML = empDetails;
+    </script>
+  
+</body>
+
+</html>
+

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Getters and Setters</h1>
+    <p id="demo"></p>
+    <script>
+        class Employee{
+            constructor(name, age, role,salary){
+                this.name = name;
+                this.age = age;
+                this.role = role;
+                this.salary = salary;
+ 
+            }
+            set setName(name){
+            this.name = name;
+        }
+            set setSalary(salary){
+                this.salary = salary;
+            }
+            get getDetails(){
+                return " Employee Details , Name : "+this.name+ " Age: "+this.age+ " Salary: "+this.salary
+                + " Role: "+this.role
+            }
+    };
+    let employee = new Employee("Goutham",23,'Jr.Software Engineer',28000);
+    document.getElementById("demo").innerHTML = employee.getDetails;
+   </script>
+</body>
+</html>

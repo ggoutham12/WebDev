@@ -1,0 +1,11 @@
+h2 ~ p{
+	color:skyblue;
+	background-color: black;
+}
+
+
+
+h2 + p{
+	color:gold;
+	background-color: black;
+}

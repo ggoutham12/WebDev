@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Methods</title>
+</head>
+<body>
+    <h1>JS Private Methods</h1>
+    <p id="demo"></p>
+     <script>
+        class Person{
+            #name
+            constructor(age,name){
+               this.age = age
+               this.#name = name
+            }
+            #details(){
+                return "My name is " +this.#name
+            }
+            getName(){
+                return this.#details()
+            }
+        }
+        const person = new Person(23,'Goutham')
+        document.getElementById("demo").innerHTML = person.getName();
+     
+
+     </script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+* p{
+    margin: 0px;
+    
+}
+body {
+    
+    font-family: 'roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: black;
+    margin: 0px;
+
+
+}
+body{
+    color: rgb(255, 255, 255,0.5);
+    text-align: justify;
+    
+}
+
+
+h2{
+    color: white;
+    
+    
+}
+
+header {
+    margin: 0px;
+    background-color: #34495E;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    position: sticky;
+    top: 0; 
+    z-index: 1000;  
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+    color: white;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+footer {
+   /* background-color: #333;
+    color: #fff;*/
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+/* Home Section */
+#home {
+    
+    color: #fff;
+    text-align: center;
+    padding: 150px 20px;
+    height: 100%;
+    width: 100%;
+    margin: auto;
+}
+#home{
+    /* background-image: url(bg2.jpg); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover; 
+    
+ 
+}
+#welcomeMsg {
+    margin-top: 0;
+    margin: 0;
+     padding: 0;
+}
+
+#home h2 {
+    font-size: 2.5em;
+    margin: 0;
+    color: #34495E;
+
+}
+#home p{
+    color: #34495E;
+}
+
+/* Teams Section */
+#teams .team-container {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    
+
+}
+
+
+#teams{
+    overflow: hidden;
+}
+#teams .team {
+    background-color: #f9f9f9;
+    text-align: left;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 5px;
+    text-align: center;
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: none;
+}
+
+#teams .team img {
+   width: 100%;
+   height: 100%;
+    object-fit: cover;
+   /*border-radius: 70%;
+  overflow: hidden;*/
+
+
+}
+
+
+ h6{
+    color: salmon;
+    padding-left: 8px;
+    padding-top: 4px;
+    /* padding-bottom: 4px; */
+    margin: 0;
+    margin-top: 4px;
+}
+.thead a , button{
+
+    font-weight:lighter
+
+}
+.thead img {
+    padding: 0 8px;
+}
+.thead ,p{
+    /* margin: 0; */
+    padding: 12px 0;
+    padding-left:   8px;
+    margin-bottom: 4px;
+    color: slategray
+   
+}
+.thead button:hover{
+    background-color: slategray;
+}
+
+/*/* Responsive Design */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    #home {
+        padding:20px 20px;
+    }
+
+    #teams .team {
+        width: 100%;
+    }
+}
+
+.heading{
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+}
+.info {
+    display: flex;
+}
+
+.info p::first-letter{
+    
+    color: white;
+    padding: 2px;
+    font-size: 40px
+}
+.info p{
+    padding: 25px;
+}
+.info{
+    color: slateblue;
+    font-size: 40px;
+}
+.info img:hover{
+   
+    width: 500px;
+}
+
+
+footer{
+    color: orange;
+    background-color : #191970;
+    position: static;
+}
+
+.timg{
+    height: 20px;
+    width: 40px;
+}
+
+.schedule_teams{
+    padding: 0;
+    margin: 0 ;
+    border: 1px solid slategray;
+    border-radius: 1cqmin;
+    box-shadow: 10px 10px 5px grey;
+}
+.timg  p {
+    padding: 0 6px;
+    /* font-size: small; */
+}
+.schedule_teams p{
+    
+    color: #34495E;
+    font-weight: bold;
+}
+button {
+    
+    margin-top: 6px;
+    margin-bottom: 6px;
+    cursor: pointer;
+    padding:.4rem 1rem;
+    
+}
+
+
+.schedule_date{
+    
+    font-size: large;
+    font-weight: bolder;
+    padding: 10px;
+    border: 1px solid rgb(3, 3, 26);
+    color:white;
+    background-color: #34495E  ;
+}
+.timg{
+    padding: 250px 0;
+}
+p{
+   
+    font-weight:normal
+    padding: 8px 0;
+    
+}
+strong{
+    color: black;
+}
+h3{
+    color: black;
+}
+.top-Moments{
+    margin: 0;
+    padding: 0;
+    border: 1px solid slateblue;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.box-container p{
+    font-size: medium;
+
+}
+.info img{
+    margin: 0%;
+    background-color: #f9f9f9;
+    justify-content: left;
+    width: 30%;
+    height: 30%;
+    background-repeat: no-repeat;
+}
+
+body{
+    background-color: #FFFFE0;
+}
+.info h3{
+    color: #34495E;
+}
+.info img{
+    margin: 0 
+    padding: 0;
+    border: 15px solid wheat;
+    border-radius: 20px;
+   
+}
+
+
+body{
+    background-color: rgba(116, 156, 168, 0.603);
+}
+h2{
+    
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+}
+h3{
+    font-weight: bolder;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.icon-wrapper img {
+    width: 20px; /* Adjust this value as needed */
+    height: 20px; /* Adjust this value as needed */
+    object-fit: cover; /* Ensures the image scales without distortion */
+    display: flex; /* Ensures proper spacing in case of inline elements */
+    margin: 0 auto; /* Centers the icon horizontally within the wrapper */
+}
+
+.icon-wrapper {
+    display: inline-flex;
+    margin: 10px; /* Adjust spacing between icons */
+}
+
+.box img{
+    box-shadow: 12px 10px 10px gray
+}
+.schedule_teams a{
+    text-decoration: none;
+}
+#contact a{
+    text-decoration: none;
+} 
+table, th, td{
+   
+    font-weight: bold;
+    margin: 10px;
+    border-collapse: collapse;
+    text-align: center;
+    color: #34495E  ;
+    border: 1px solid black;
+}
+
+.table{
+
+    background-image: linear-gradient(to right , orange , white, darkgreen);
+    height: 50%;
+    width: 90%;
+    text-align: center;
+    justify-items: center;
+    justify-content: center;
+}
+.box::first-letter{
+    color: black;
+    
+    font-size: 40px
+}
+
+.awards img{
+    /* margin: 0%; */
+    background-color: #f9f9f9;
+    width: 30%;
+    height: 30%;
+    border-radius: 20px;
+    border: 15px solid wheat;
+    box-shadow:  12px 10px 10px gray;
+}
+
+.awards img:hover{
+    width: 500px;
+    background-color: wheat;
+}
+
+.awardsimg{
+    /* display: flex; */
+}
+
+#home{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+ #home{
+            height: 100vh; 
+            width: 100%;
+
+            background-image: url('bg4.webp'); Path to your image
+            background-size: cover; /* Make the background image cover the entire section */
+            background-position: center; /* Center the background image */
+            background-repeat: no-repeat; /* Prevent the image from repeating */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            font-size: 2rem;
+}  
+

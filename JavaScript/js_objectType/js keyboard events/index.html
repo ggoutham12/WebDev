@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Keyboard events</title>
+</head>
+<body>
+     <h1>JS Keyboard Events</h1>
+      
+     <input type="text" id="msg">
+     <script>
+        let textBox = document.getElementById("msg")
+        textBox.addEventListener('keydown',event=>{
+            console.log(`key=${event.key},code=${event.code}`)
+        })
+
+        let ageStr = prompt('How old are you?')
+        let age = Number(ageStr)
+
+        let feedback =  age>=18 ? `You're eligible to vote` : `You're not Eligible to vote`
+        alert(feedback)
+     </script>
+
+     <style>
+        #msg{
+            padding: 10px;
+            background-color: yellow;
+            color: black;
+             text-align: center;
+        }
+        #msg:hover{
+            width: 300px;
+            height: 190px       ;
+            cursor: pointer;
+        }
+     </style>
+</body>
+</html>

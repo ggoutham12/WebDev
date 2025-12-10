@@ -1,0 +1,37 @@
+.outerbox{
+    display: flex;
+    justify-content: space-around;
+}
+.box1, .box2 , .box3, .box4{
+    width: 200px;
+    height: 150px;
+    background-color: blue;
+    border: 2px solid white;
+    justify-content: space-around;
+}
+.box1{
+    flex: 1 2 0px;   
+     /* first element denots flex grow , second element denoted flex direction */
+}
+
+.container{
+    display: flex;
+   
+}
+
+.para1{
+    background-color: aqua;
+    flex: 1;
+}
+.para2{
+   background-color: brown;
+   flex: 1;
+}
+.para3{
+    background-color: wheat;
+    flex: 1;
+    order: 1;
+}
+p{
+    padding: 10px;
+}

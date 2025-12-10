@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Deep & Shallow Copy</h1>
+   
+   <script>
+       let obj1= {
+        name : 'Goutham',
+        details : {
+            age : 21
+        }
+       }
+       let obj2 = {...obj1}
+       obj2.name = 'Goutham G'
+       obj2.details.age = 22
+       console.log(obj1.details.age);
+       console.log(obj1);
+       console.log(obj2);
+       
+
+       greet();
+
+       function greet(){
+        console.log('HELLO');   
+       }
+
+       let arr=[1,2,3,4,2,1]
+        arr.forEach(x=>console.log(x*2))
+
+    
+       
+   </script>
+</body>
+</html>

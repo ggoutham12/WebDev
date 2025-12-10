@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Dom</title>
+</head>
+<body>
+    <h1>JS DOM - Get Element By Tag</h1>
+    <h2>First Heading</h2>
+     <p>First Paragraph</p>
+     <h2>Second Heading</h2>
+     <p>Second Paragraph</p>
+     <h2>Third Heading</h2>
+    
+     <button class="btn">Click to Find H2 Tags</button>
+
+     <script>
+        document.getElementsByClassName("btn")[0].onclick = function(){
+            let count = document.getElementsByTagName('h2');
+            alert('No of H2 Tags : '+count.length)
+        }
+     </script>
+</body>
+</html>

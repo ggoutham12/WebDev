@@ -1,0 +1,64 @@
+<div>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <p id="demo"></p>
+        <h1>JS Inheritance</h1>
+    
+    <script>
+    //      class Car{
+    //     constructor(brand){
+    //         this.brand = brand
+    //     }
+    //     present(){
+    //         return " I Own this car "+this.brand
+    //     }
+    // }
+    // class CarModel extends Car{
+    //     constructor(model,brand){
+    //         super(brand);
+    //         this.model = model
+    //     }
+    //     showModel(){
+    //         return this.present()+ " it is a "+this.model
+    //     }
+    // }
+    // let carModel = new CarModel('Ford','Mustang');
+    // document.getElementById("demo").innerHTML = carModel.showModel();
+    
+    class Employee{
+        constructor(name, age, salary){
+           this.name = name
+           this.age = age
+           this.salary = salary
+        }
+        static details(cname){
+            return " Emp name: "+this.name+ " Emp age: "+this.age+ " Emp Salary: "+
+            this.salary
+        }  
+    }
+    class EmpDetails extends Employee{
+        constructor(name,age,salary,designation){
+            super(name)
+            super(age)
+            super(salary)
+            this.designation=designation
+        }
+        showDetails(){
+            return Employee.details()+ " ," +this.designation
+        }
+    }
+    let Person = new EmpDetails('Goutham',23,30000,'Jr.Software Engineer')
+    document.getElementById("demo").innerHTML = person.showDetails();
+
+         </script>
+    
+    </body>
+    </html>
+</div>

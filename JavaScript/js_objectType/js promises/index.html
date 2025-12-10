@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Promises</title>
+</head>
+<body>
+    <h1>JavaScript Promises Example</h1>
+    <hr>
+    <p id="demo">Waiting for Promise...</p>
+
+    <script>
+        let myPromise = new Promise((resolve, reject) => {
+            let success = true; // Change to false to test reject
+
+            setTimeout(() => {
+                if (success) {
+                    resolve("Operation Successful! ✅");
+                } else {
+                    reject("Operation Failed! ❌");
+                }
+            }, 2000);
+        });
+
+        myPromise
+            .then(result => {
+                document.getElementById("demo").innerHTML = result;
+                console.log(result);
+            })
+            .catch(error => {
+                document.getElementById("demo").innerHTML = error;
+                console.error(error);
+            })
+            .finally(() => console.log("Promise execution completed!"));
+    </script>
+</body>
+</html>

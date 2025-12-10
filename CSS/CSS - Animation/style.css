@@ -1,0 +1,37 @@
+p{
+    padding: 50px;
+    margin: 100px;
+    background-color: wheat;
+    animation-name: demo;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes demo {
+    /* from{
+        background-image: linear-gradient(to right, skyblue, darkblue);
+    }
+    to{
+        background-image: linear-gradient(to left skyblue , aqua);
+    } */
+
+    0%{
+        background-color: antiquewhite;
+    }
+    25%{
+        background-color: aqua;
+    }
+    50%{
+        background-color:cadetblue;
+    }
+    75%{
+        background-color: crimson;
+    }
+    100%{
+        background-color: deeppink;
+
+
+
+
+        
+    }
+}

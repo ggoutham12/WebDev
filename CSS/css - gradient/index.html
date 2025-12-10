@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Table</title>
+
+    <style>
+        table,
+        th,
+        td {
+            padding: 10px;
+            border: 1px solid black;
+            border-collapse: collapse;
+            /* color: black;
+            background-image: linear-gradient(to right, aqua, white ); */
+            text-transform: uppercase
+
+        }
+        tr:hover{
+            color: black;
+            background-color: yellow;
+        }
+
+        tfoot>tr>td {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>CSS- Table</h1>
+        <hr>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">Id</th>
+                    <th colspan="3">Name</th>
+                    <th colspan="2">Mail Id</th>
+                    <th colspan="2">Contact Number</th>
+                </tr>
+
+                <tr>
+                    <th>First Name</th>
+                    <th>Middle Name</th>
+                    <th>Last Name</th>
+                    <th>Personal</th>
+                    <th>Professional</th>
+                    <th>Personal</th>
+                    <th>Professional</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Mahindra</td>
+                    <td>Singh</td>
+                    <td>Dhoni</td>
+                    <td>msd@official.com</td>
+                    <td>msd7@ind.com</td>
+                    <td>8765477771</td>
+                    <td>987654321</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Sachin</td>
+                    <td>Ramesh</td>
+                    <td>Tendulkar</td>
+                    <td>sachin@official.com</td>
+                    <td>sachin17@ind.com</td>
+                    <td>9465477771</td>
+                    <td>967654321</td>
+                </tr>
+               
+            </tbody>
+
+            <tfoot>
+                <td colspan="8">All Details are Dummy!!</td>
+            </tfoot>
+        </table>
+    </main>
+</body>
+
+</html>

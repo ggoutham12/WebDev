@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Mouse Events</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        #myButton {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        #myButton:hover {
+            background-color: darkblue;
+        }
+        #myBox {
+            width: 200px;
+            height: 200px;
+            background-color: lightgray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px auto;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Mouse Events</h1>
+    <hr>
+
+    <!-- Clickable Button -->
+    <button id="myButton">Click Me</button>
+
+    <!-- Box to demonstrate hover & mouse events -->
+    <div id="myBox">Hover over me</div>
+
+    <p id="mousePosition"></p>
+
+    <script>
+        // Click Event
+        document.getElementById("myButton").addEventListener('click', function() {
+            alert('Mouse Button Clicked!');
+        });
+
+        // Mouse Over and Mouse Out Events
+        let box = document.getElementById("myBox");
+        
+        box.addEventListener("mouseover", function() {
+            box.style.backgroundColor = "yellow";
+        });
+
+        box.addEventListener("mouseout", function() {
+            box.style.backgroundColor = "lightgray";
+        });
+
+        // Mouse Move Event (Tracking Mouse Position)
+        document.addEventListener("mousemove", function(event) {
+            document.getElementById("mousePosition").textContent = 
+                `Mouse Position: X=${event.clientX}, Y=${event.clientY}`;
+        });
+
+    </script>
+</body>
+</html>

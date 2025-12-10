@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="register-style.css">
+</head>
+<body>
+    <h1> KickStart with an Exciting Course </h1>
+
+    <form action="http://localhost:8080/courses/register" method="post">
+        <label for="name">Enter your Name: </label><br>
+        <input type="text" name="name"><br><br>
+
+        <label for="email">Enter your EmailId: </label><br>
+        <input type="email" name="email_id"><br><br>
+
+        <label for="course">Choose a Course </label>
+        <br>
+        <select name="course_name" id="course_name">
+            <option value="Core Java">Core Java</option>
+            <option value="Python for ML">Python for ML</option>
+            <option value="Spring Boot">Spring Boot</option>
+            <option value="Advanced Java">Advanced Java</option>
+            <option value="React Js">React Js</option>
+            <option value="SQL">SQL</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+
+

@@ -1,0 +1,42 @@
+#home li {
+    
+   
+}
+li{
+    
+    list-style: none; 
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: #f4f4f4;
+    }
+
+*{
+    font-family: 'roboto', sans-serif;
+}
+.img-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr
+    grid-gap: 10px;
+    width: 80vw;
+    max-width: 1000px;
+}
+.image {
+    overflow: hidden;
+}
+
+.image img {
+    width: 30%;
+    height: 50%;
+    object-fit: cover;
+    display: block;
+}

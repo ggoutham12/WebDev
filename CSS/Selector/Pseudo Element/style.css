@@ -1,0 +1,10 @@
+h1::first-letter{
+	color: red; background-color: yellow;
+}
+p::first-line{
+	color:gold;background-color: black;
+}
+p::selection{
+	color:green;
+	background-color: black;
+}

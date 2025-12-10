@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JS Rest Operator</h1>
+    <hr>
+
+    <script>
+        function fun(...input){
+            let sum = 0;
+
+            for(let i of input){
+                sum+=i;
+            }
+            return sum
+        }
+        console.log(fun(1,2,1,4))
+
+        // Hoisting inJS 
+        
+        console.log(a); 
+        var a = 10;
+        console.log(a); // 10
+
+    </script>
+</body>
+</html>

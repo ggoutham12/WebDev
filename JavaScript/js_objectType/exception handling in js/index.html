@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Exception Handling</title>
+</head>
+<body>
+    <h1>JS Exception Handling</h1>
+    <script>
+        //    function add(x,y){
+        //        return x+y
+        //    }
+
+        // throw statment is used to throw user defined exception
+
+           try {
+            
+            let result = add(10,20)
+            console.log(result)
+            
+           } catch (e) {
+              console.log({name : e.name, message: e.message})
+           }
+           finally{
+            console.log('Try-catch block ended!--')
+           }
+           console.log('End of try-catch');
+
+           
+    </script>
+</body>
+</html>

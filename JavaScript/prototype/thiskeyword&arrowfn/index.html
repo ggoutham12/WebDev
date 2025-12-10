@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>This in JavaScript</title>
+    <script src="script.js"></script>
+   
+</head>
+<body>
+    <h1>JavaScript <i>this</i> keyword</h1>
+
+    <button onclick="this.style.display='none'">Click to remove me</button>
+    <hr>
+
+    <h2>JavaScript Arrow Function</h2>
+    <p id="demo"></p>
+
+    <script>
+        let myFunction= (a,b)=>a*b;
+        document.getElementById("demo").innerHTML = myFunction(10,20);
+
+       let hello ="";
+
+       hello=()=>{
+        return "Hello World"
+       }
+       document.getElementById("demo").innerHTML = hello();
+    </script>
+   
+</body>
+</html>
